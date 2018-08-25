@@ -7,7 +7,7 @@ As such, the script relies on the user to supply a new resources.assets.resS. Th
 aims to serve as a reference on the entrails of said file, so that interested parties will
 have a basic guideline on how to create a custom version themselves. 
 
-(For info on how resources.assets.resS and resources.assets are interlinked read [[here|resources.assets]])
+(For info on how resources.assets.resS and resources.assets are interlinked, read [[here|resources.assets]].)
 
 This data has been recovered from a vault full of Black IC by the
 deckers **Zetor** and **Cirion**.
