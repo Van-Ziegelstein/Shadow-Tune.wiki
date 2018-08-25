@@ -30,7 +30,7 @@ Or with POSIX character classes:
 
 The `.{8}` at the end bundles both the track size and the resS offset. This is possible because both of these values take up four bytes each, and they appear in succession. 
 
-Using grouping mechanisms, we can extract substrings from a successful match:
+Using [grouping mechanisms](https://www.regular-expressions.info/refcapture.html), we can extract substrings from a successful match:
 
 `([\w]+)\x00*\x02\x00{3}\x0E\x00{7}\x02\x00{3}(.{8})`
 
@@ -44,4 +44,4 @@ Some might also wonder why the leading `\x00*` has a * quantifier. The reason fo
 
 # Making sense of the byte soup
 
-The four bytes of the track size and the resS offset have to be "interpreted" as unsigned integer values in order to get the numbers we're interested in. Most programming languages should have a mechanism in place to handle such a task (e.g. Python has an [unpack](https://docs.python.org/3/library/struct.html) routine similar to that of Perl). 
+The four bytes of the track size and the resS offset have to be "interpreted" as unsigned integer values in order to get the numbers we're interested in. More importantly, for these integer values to turn out correct the bytes have to be stored in [little-endian](https://en.wikipedia.org/wiki/Endianness) order. Most programming languages should have a mechanism in place to handle such a task with minimal headache on the coder's part (e.g. Python has an [unpack](https://docs.python.org/3/library/struct.html) routine similar to that of Perl). 
