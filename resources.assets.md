@@ -15,7 +15,7 @@ Resources.assets contains lots of stuff, not just the metadata for the music. Th
 
 A picture should make this more clear:
 
-[[images/hex_pattern1.png|height=90px]]
+[[images/hex_pattern1.png|height=90px,width=910]]
 
 The bytes in the blue box are the track name (in this case Berlin-Haven). The name is then immediately followed by the delimiter sequence in the yellow box. After this come the two purple  boxes we're interested in: the track size and the resS offset.
 
