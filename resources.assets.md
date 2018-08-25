@@ -38,7 +38,7 @@ respectively:
 
 `([[:alnum:]-]+)\x00*\x02\x00{3}\x0E\x00{7}\x02\x00{3}(.{8})`
 
-If you look at the source code of Shadow-Tune, though, you'll notice that the parsing routine omits the last `(.{8})`. This is because the script makes use of a special Perl built-in variable to calculate the file offsets of those eight bytes from the "tail" of a successful match. These offsets are later used during the update process to locate the track sizes and resS offsets directly.
+If you look at the source code of Shadow-Tune, though, you'll notice that the parsing routine omits the last `(.{8})`. This is because the script makes use of a special Perl built-in variable to calculate the absolute file positions of those eight bytes from the "tail" of a successful match. These positions are later used during the update process to locate the track sizes and resS offsets directly.
 
 Some might also wonder why the leading `\x00*` has a * quantifier. The reason for this is that the delimiter byte sequence is aligned to four-byte words. If the final letters of the preceding name string don't fill up an entire word, the rest is padded with zeroes. As a consequence, the initial `\x02` of the delimiter sequence might be preceded by up to three or no null bytes.     
 
