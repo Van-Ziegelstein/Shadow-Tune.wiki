@@ -1,9 +1,9 @@
 # Role
-While [[resources.assets.resS|resources.assets.resS]] contains the actual music tracks, resources.assets contains the corresponding metadata. For each track the following values are stored:
+While [[resources.assets.resS|resources.assets.resS]] contains the actual music tracks, resources.assets contains the corresponding metadata. For each track the following values are stored (as first discovered by **Zetor**):
 
 * Name
 * Track size
-* Offset into resources.assets.resS 
+* Offset into resources.assets.resS  
 
 When the original resources.assets.resS is replaced with a new one, these values
 need to be updated for each track. The following sections document how resources.assets can be parsed.
@@ -34,7 +34,7 @@ Using [grouping mechanisms](https://www.regular-expressions.info/refcapture.html
 
 `([\w]+)\x00*\x02\x00{3}\x0E\x00{7}\x02\x00{3}(.{8})`
 
-respectively
+respectively:
 
 `([[:alnum:]-]+)\x00*\x02\x00{3}\x0E\x00{7}\x02\x00{3}(.{8})`
 
