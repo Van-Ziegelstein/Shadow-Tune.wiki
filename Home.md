@@ -7,4 +7,6 @@ their music resources.
 # About
 [[resources.assets.resS|resources.assets.resS]]
 
+[[resources.assets|resources.assets]]
+
 [[FAQ|FAQ]]
